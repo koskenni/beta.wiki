@@ -14,7 +14,7 @@ Helsinki 2018
 
 3. [[The structure of the Beta rules|structure-of-beta-rules]]
 
-4. [[LIMITOR: The definition of the input record|definition-of-input-record]]
+4. [[LIMITOR: The definition of the input record|The-definition-of-the-input-record]]
 
 5. [[Text extraction|text-extraction]]
 
