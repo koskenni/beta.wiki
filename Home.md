@@ -1,10 +1,9 @@
 # Welcome to the beta wiki!
 
-[[Beta Manual|The-Beta-manual]]
+A [[Manual for using Beta|https://github.com/koskenni/beta/betaref.md]] (betaref.md) is maintained separately within this project. This wiki is intended for additional material including:
 
-[[History of Beta|history]]
+1. [[Problems and their solutions|faq]]: Practical problems when installing and using beta.py.
 
-[[Technical Details|technical]]
+2. [[Technical details|technical]]: Internal design of the beta.py
 
-1. Benny Brodda, 1977, "BETA-systemet: En sammanfattning", in 
-   [Proceedings of NODALIDA 1977, pages 20-26](http://www.aclweb.org/anthology/W77-0103)
+3. [[History of Beta|history]]: Information of various implementations of Beta and publications describing Beta or its use can be recorded here.
