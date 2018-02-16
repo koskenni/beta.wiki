@@ -1,6 +1,6 @@
 # Welcome to the beta wiki!
 
-A [[Manual for using Beta|https://github.com/koskenni/beta/betaref.md]] (betaref.md) is maintained separately within this project. This wiki is intended for additional material including:
+A [[Manual for using Beta|https://github.com/koskenni/beta/master/betaref.md]] (betaref.md) is maintained separately within this project. This wiki is intended for additional material including:
 
 1. [[Problems and their solutions|faq]]: Practical problems when installing and using beta.py.
 
