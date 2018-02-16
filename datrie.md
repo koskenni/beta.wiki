@@ -1,6 +1,6 @@
 # How to install datrie
 
-The beta.py program depends on a package *datrie*, see [[Python Package Index|https://pypi.python.org/pypi/datrie]] (PyPI).  The package *datrie* implements so called letter tries ([[trie|https://en.wikipedia.org/wiki/Trie]]) very efficiently which is essential in the Beta algorithm.  Otherwise Beta would not be capable of handling grammars with a hundred thousand rules or so. 
+The beta.py program depends on a package *datrie*, see [[Python Package Index|https://pypi.python.org/pypi/datrie]] (PyPI).  The package *datrie* implements so called *tries* or letter trees ([[trie|https://en.wikipedia.org/wiki/Trie]]) very efficiently which is essential in the Beta algorithm.  Thanks to it, beta.py can handle grammars with thousands of rules in an efficient manner. 
 
 The package *datrie*  can be loaded for global use (if you have the priviliges) by using a command:
 
