@@ -1,10 +1,14 @@
 # Installing beta.py on your computer
 
+You can install beta.py on a **Linux**, **Unix**, **Mac iOS**, or **Windows 7** systems. It seems to work in an identical way on each of these platforms. Of course, installing some prerequisites is different.
+
 You need a Python 3 system in order to install beta.py. A fairly recent one is recommended: at least version 3.5 is good but probably also any version from 3.3 on.  On many computers a version of Python 3 is already installed. If you need to install or upgrade, see [[separate instructions|python]] in this wiki and elsewhere in the net. 
+
+**Note:** the command to start the Python compiler/interpreter may vary: it can be either `python`, `python3`, `python3.5` or similar. You will find out the version by starting it. 
 
 ## Getting the by cloning
 
-If you are a programmer and you know what *git* is, you are advised to load beta.py by cloning the koskenni/beta by executing the following commands on your computer:
+Git is an advanced system for collaborative program development.  It is usually already present in Linux, Unix and Mac iOS systems and can be downloaded and installed for Windows 7. If you are a programmer and you know what *git* is (and it is available on your computer), you are advised to load beta.py by cloning the koskenni/beta by executing the following commands on your computer:
 
     $ cd
     $ mkdir github
@@ -19,15 +23,21 @@ If you are not a programmer or not familiar with git, you can download only the 
 
     https://raw.githubusercontent.com/koskenni/beta/master/beta.py
 
+Then, just save the page e.g. in your home directory.
+
 ## Direct use of the file
 
 You can put the beta.py file anywhere you like.  If you have used git clone for getting it, the file might ve in e.g. in your `~/github/beta/` directory. In order to execute it, you need to call python3 and give the full path of the beta.py file, e.g.:
 
     $ python3 ~/github/beta/beta.py myrules.py
 
+If you saved the beta.py file in your home directory, the command will, of course, be:
+
+    $ python3 ~/beta.py myrules.bta
+
 ## Proper installation
 
-You can make the using of beta.py more convenient through the following steps:
+The following instructions apply to Linux, Unix and Mac iOS. You can make the using of beta.py more convenient through the following steps:
 
 1. First you must find out the full path of the python3 you are using (here on a Mac iOS):
 
@@ -49,5 +59,3 @@ You can make the using of beta.py more convenient through the following steps:
 Now you can call the beta just like a normal program, e.g.:
 
     $ beta myrules.bta
-
-
