@@ -2,7 +2,7 @@
 
 1. [[How to install beta.py|install]]
 
-1. [[Which version of Python to use|python]]
+1. [[Python versions and installing them|python]]
 
 1. [[How to install datrie|datrie]]
 
