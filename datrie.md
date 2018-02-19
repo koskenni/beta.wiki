@@ -20,6 +20,6 @@ In **Linux** systems, all packages needed for the installation of datrie are usu
 
 If you are using a server for which you have **only normal** user privileges, you might use the following command in order to install datrie in your home directory:
 
-    $ pip3 install --install-option="--prefix=$HOME/.local" datrie
+    $ python3 -m pip install --install-option="--prefix=$HOME/.local" datrie
 
 You can use such a local installation just as easily as a global installation.  The only difference is that other users on the same computer must install their own copies.
