@@ -14,7 +14,7 @@ If *pip3* is not installed on your system, you must first install it by some mea
 
 On **Windows** systems, the attempt to install datrie may complain that you need "visual-cpp-build-tools" package in order to install datrie.  Such a package is available from the net. Just load the installer file and run the installer, and repeat the installation of datrie as above.
 
-On **Mac iOS** you probably need the "Xcode" package in order to install datrie. Xcode is freely available from the AppStore.
+On **Mac OS X** you probably need the "Xcode" package in order to install datrie. Xcode is freely available from the AppStore.
 
 In **Linux** systems, all packages needed for the installation of datrie are usually already a part of the system.
 
