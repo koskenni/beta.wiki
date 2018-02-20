@@ -1,10 +1,18 @@
 # Installing *beta.py* on your computer
 
-You can install beta.py on a **Linux**, **Unix**, **Mac OS X**, or **Windows 7** systems. It seems to work in an identical way on each of these platforms. Of course, installing some prerequisites is different.
+Installing consists of:
+
+1. Checking that you have a *Python 3* on your system, and perhaps installing it. See a [[separate page|python]].
+
+2. Installing *datrie* package, and perhaps installing some prerequisites if necessary. See a [[separate page|datrie]].
+
+3. Installing *beta.py* itself. See the instructions below.
+
+You can install beta.py on a **Linux**, **Unix**, **Mac OS X**, or **Windows 7** systems. It seems to work in an identical way on each of these platforms. Of course, the installing is a bit different.
 
 You need a Python 3 system in order to install beta.py. A fairly recent one is recommended: at least version 3.5 is good but probably also any version from 3.3 on.  On many computers a version of Python 3 is already installed. If you need to install or upgrade, see [[separate instructions|python]] in this wiki and elsewhere in the net. 
 
-**Note:** the command to start the Python compiler/interpreter may vary: it can be either `python`, `python3`, `python3.5` or similar. You will find out the version by starting it. 
+**Note:** the command to start the Python compiler/interpreter may vary: it can be either `python`, `python3`, `python3.6` or similar. You will find out the name and the version by trying and starting it. 
 
 ## Getting the by cloning
 
