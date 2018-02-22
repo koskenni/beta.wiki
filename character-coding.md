@@ -4,6 +4,8 @@ The beta.py is implemented in **Python 3** which uses internally **[[Unicode|htt
 
 In files, the Unicode characters are usually encoded according to **UTF-8** scheme, where characters are stored in one or several bytes.  Typically, English letters and punctuation characters are stored in one byte, and any other national characters such as *é, ü, ö, þ* require two bytes (even if they had an one-byte code in Latin-1).
 
+Editors, such as Emacs, are often too clever with character codings.  They are prepared to read in, process and save files in many different codings.  See the discussion at the end of this page to understand and handle codings with Emacs.
+
 ## Your terminal has to be in UTF-8
 
 You can find out what coding your terminal is using by typing:
@@ -12,6 +14,24 @@ You can find out what coding your terminal is using by typing:
     UTF-8
 
 If the answer was UTF-8, the coding of the terminal is correct. If the answer was ISO-8859-1 or such, the coding is wrong (Latin-1) or something.  You must change the coding, see e.g. `$ man locale` and the setting of your terminal program.
+
+## Finding out the coding of your rules and data
+
+If your shell/terminal uses the correct coding, you can find out whether your rules and data are in UTF-8 by various commands, e.g. `cat` or `head`:
+
+    $ head myrules.beta
+    ...
+    UIT; +VF:U*I=T;
+    Y?; +N:Y?;
+
+The question marks (?) instead of (ö) reveal that the coding of the rules is probably Latin-1, not UTF-8. You can also try `less`:
+
+    ...
+    UIT; +VF:U*I=T;
+    Y<99>; +N:Y<99>;
+    ...
+
+Again, we see that (ö) is not rendered properly. It is shown as **\<99\>** which is some hexadecimal code for (ö) in Latin-1.
 
 ## Error messages because of wrong coding
 
