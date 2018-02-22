@@ -4,6 +4,17 @@ The beta.py is implemented in **Python 3** which uses internally **[[Unicode|htt
 
 In files, the Unicode characters are usually encoded according to **UTF-8** scheme, where characters are stored in one or several bytes.  Typically, English letters and punctuation characters are stored in one byte, and any other national characters such as *é, ü, ö, þ* require two bytes (even if they had an one-byte code in Latin-1).
 
+## Your terminal has to be in UTF-8
+
+You can find out what coding your terminal is using by typing:
+
+    $ locale LC_CTYPE
+    UTF-8
+
+If the answer was UTF-8, the coding of the terminal is correct. If the answer was ISO-8859-1 or such, the coding is wrong (Latin-1) or something.  You must change the coding, see e.g. `$ man locale` and the setting of your terminal program.
+
+## Error messages because of wrong coding
+
 Thus, both the beta rule grammars and the input data to beta.py have to be in Unicode UTF-8.  If the input is Latin-1 with characters whose code value is 128 or higher, a Python program like beta.py will produce a cryptic **error message** such as:
 
     $ python3.5 beta.py -r foo.bta
@@ -18,10 +29,7 @@ Thus, both the beta rule grammars and the input data to beta.py have to be in Un
 
 The last line of the error message tells the reason.
 
-When in doubt, you can **find the coding of a file** by using the `file` command, in this case it concludes that it is Latin-1/ISO-8839-1, i.e. eight-bit coding:
-
-    $ file foo.bta
-    foo.bta: ISO-8859 C++ program text
+## Converting data or rules from Latin-1 into UTF-8
 
 If your data or rule grammars happens to be in eight-bit Latin-1/ISO-8859-1 code, in Gnu/Linux and in Mac iOS, you can **convert the coding** with a command:
 
