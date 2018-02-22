@@ -9,34 +9,43 @@ Editors, such as Emacs, are often too clever with character codings.  They are p
 ## Your terminal has to be in UTF-8
 
 You can find out what coding your terminal is using by typing:
-
+```
     $ locale LC_CTYPE
     UTF-8
-
+```
 If the answer was UTF-8, the coding of the terminal is correct. If the answer was ISO-8859-1 or such, the coding is wrong (Latin-1) or something.  You must change the coding, see e.g. `$ man locale` and the setting of your terminal program.
 
 ## Finding out the coding of your rules and data
 
-If your shell/terminal uses the correct coding, you can find out whether your rules and data are in UTF-8 by various commands, e.g. `cat` or `head`:
+1. If the file is in UTF-8 coding and it contains characters for which Latin-1 and UTF-8 differ, such as (ö), you will get the answer by using command `file`:
+```
+    $ file sylfi.bta
+    sylfi.bta: UTF-8 Unicode English text
+```
+If the answer contained "UTF-8" then the coding is correct.  If it does not contain "UTF-8" then the coding is incorrect (or maybe there were no characters beyond code value 127).
 
+2. If your shell/terminal uses the correct coding, you can find out whether your rules and data are in UTF-8 by various commands, e.g. `cat` or `head`:
+```
     $ head myrules.beta
     ...
     UIT; +VF:U*I=T;
     Y?; +N:Y?;
+```
+The question marks (?) instead of (ö) reveal that the coding of the rules is probably Latin-1, not UTF-8. 
 
-The question marks (?) instead of (ö) reveal that the coding of the rules is probably Latin-1, not UTF-8. You can also try `less`:
-
+3. You can also try `less`:
+```
     ...
     UIT; +VF:U*I=T;
     Y<99>; +N:Y<99>;
     ...
-
+```
 Again, we see that (ö) is not rendered properly. It is shown as **\<99\>** which is some hexadecimal code for (ö) in Latin-1.
 
 ## Error messages because of wrong coding
 
 Thus, both the beta rule grammars and the input data to beta.py have to be in Unicode UTF-8.  If the input is Latin-1 with characters whose code value is 128 or higher, a Python program like beta.py will produce a cryptic **error message** such as:
-
+```
     $ python3.5 beta.py -r foo.bta
     Traceback (most recent call last):
       File "beta.py", line 342, in <module>
@@ -46,17 +55,17 @@ Thus, both the beta rule grammars and the input data to beta.py have to be in Un
       File "/Library/Frameworks/Python.framework/Versions/3.5/lib/python3.5/codecs.py", line 321,
         in decode (result, consumed) = self._buffer_decode(data, self.errors, final)
     UnicodeDecodeError: 'utf-8' codec can't decode byte 0xf6 in position 117: invalid start byte
-
+```
 The last line of the error message tells the reason.
 
 ## Converting data or rules from Latin-1 into UTF-8
 
 If your data or rule grammars happens to be in eight-bit Latin-1/ISO-8859-1 code, in Gnu/Linux and in Mac iOS, you can **convert the coding** with a command:
-
+```
     $ iconv -f iso8859-1 -t utf-8 < old-file.txt > new-file.txt
-
+```
 On Emacs, one may also convert the coding by loading in the Latin-1 encoded file, telling Emacs that the buffer is to be saved as UTF-8 by a command:
-
+```
     ^X RET F utf-8-unix
-
+```
 The buffer will be saved (ˆX ^S) in Unicode UTF-8 encoding which is exactly what one wanted.
