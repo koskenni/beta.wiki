@@ -17,16 +17,20 @@ If the answer was UTF-8, the coding of the terminal is correct. If the answer wa
 
 ## Finding out the coding of your rules and data
 
-1. Emacs editor might be the best tool for finding out the coding system of your old files. Load the file in a buffer and look at the lower left corner of the window. `U` = Unicode UTF-8, `1` = Latin-1/ISO-8859-1, `DOS` = Microsoft DOS eight bit code (possibly with code page 437). If you look closely at some national character and ask the hex and oct codes of that by typing ´^X =´ , you find the code value.  Wikipedia has good information about code pages and code values. Once you know the coding, you probably can use the `iconv` program to convert the data.
+### Finding out what the coding might be
 
-2. If the file is in UTF-8 coding and it contains characters for which Latin-1 and UTF-8 differ, such as (ö), you will get the answer by using command `file`:
+Emacs editor might be the best tool for finding out the coding system of your old files. Load the file in a buffer and look at the lower left corner of the window. `U` = Unicode UTF-8, `1` = Latin-1/ISO-8859-1, `DOS` = Microsoft DOS eight bit code (possibly with code page 437). If you look closely at some national character and ask the hex and oct codes of that by typing ´^X =´ , you find the code value.  Wikipedia has good information about code pages and code values. Once you know the coding, you probably can use the `iconv` program to convert the data.
+
+### Checking whether the coding is correct
+
+If the file is in UTF-8 coding and it contains characters for which Latin-1 and UTF-8 differ, such as (ö), you will get the answer by using command `file`:
 ```
     $ file sylfi.bta
     sylfi.bta: UTF-8 Unicode English text
 ```
 If the answer contained "UTF-8" then the coding is correct.  If it does not contain "UTF-8" then the coding is incorrect (or maybe there were no characters beyond code value 127).
 
-2. If your shell/terminal uses the correct coding, you can find out whether your rules and data are in UTF-8 by various commands, e.g. `cat` or `head`:
+If your shell/terminal uses the correct coding, you can find out whether your rules and data are in UTF-8 by various commands, e.g. `cat` or `head`:
 ```
     $ head myrules.beta
     ...
@@ -42,7 +46,7 @@ The question marks (?) instead of (ö) reveal that the coding of the rules is pr
     Y<99>; +N:Y<99>;
     ...
 ```
-Again, we see that (ö) is not rendered properly. It is shown as **\<99\>** which is some hexadecimal code for (ö) in Latin-1.
+Again, we see that (ö) is not rendered properly. It is shown as **\<99\>** which is some hexadecimal code for (ö) in DOS Swedish/Finnish code page 437.
 
 ## Error messages because of wrong coding
 
