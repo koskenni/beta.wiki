@@ -39,7 +39,7 @@ If your shell/terminal uses the correct coding, you can find out whether your ru
 ```
 The question marks (?) instead of (ö) reveal that the coding of the rules is probably Latin-1, not UTF-8. 
 
-3. You can also try `less`:
+You can also try `less`:
 ```
     ...
     UIT; +VF:U*I=T;
