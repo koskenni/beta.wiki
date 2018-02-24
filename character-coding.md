@@ -17,7 +17,9 @@ If the answer was UTF-8, the coding of the terminal is correct. If the answer wa
 
 ## Finding out the coding of your rules and data
 
-1. If the file is in UTF-8 coding and it contains characters for which Latin-1 and UTF-8 differ, such as (ö), you will get the answer by using command `file`:
+1. Emacs editor might be the best tool for finding out the coding system of your old files. Load the file in a buffer and look at the lower left corner of the window. `U` = Unicode UTF-8, `1` = Latin-1/ISO-8859-1, `DOS` = Microsoft DOS eight bit code (possibly with code page 437). If you look closely at some national character and ask the hex and oct codes of that by typing ´^X =´ , you find the code value.  Wikipedia has good information about code pages and code values. Once you know the coding, you probably can use the `iconv` program to convert the data.
+
+2. If the file is in UTF-8 coding and it contains characters for which Latin-1 and UTF-8 differ, such as (ö), you will get the answer by using command `file`:
 ```
     $ file sylfi.bta
     sylfi.bta: UTF-8 Unicode English text
@@ -69,3 +71,11 @@ On Emacs, one may also convert the coding by loading in the Latin-1 encoded file
     ^X RET F utf-8-unix
 ```
 The buffer will be saved (ˆX ^S) in Unicode UTF-8 encoding which is exactly what one wanted.
+
+## Converting data or rules from DOS to UTF-8
+
+Some very old files may be in DOS Code page 437 eight bit encoding which is quite different from Latin-1.  Fortunately, the `iconv` program knows that conversion as well:
+
+```
+$ iconv -f 437 -t utf-8 < myrules.text > myrules.utf-8
+```
