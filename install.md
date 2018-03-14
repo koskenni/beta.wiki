@@ -14,7 +14,7 @@ You need a Python 3 system in order to install beta.py. A fairly recent one is r
 
 **Note:** the command to start the Python compiler/interpreter may vary: it can be either `python`, `python3`, `python3.6` or similar. You will find out the name and the version by trying and starting it. 
 
-## Getting the by cloning
+## Getting the whole beta.py by cloning
 
 Git is an advanced system for collaborative program development.  It is usually already present in Linux, Unix and Mac OS X systems and can be downloaded and installed for Windows 7. If you are a programmer and you know what *git* is (and it is available on your computer), you are advised to load beta.py by cloning the koskenni/beta by executing the following commands on your computer:
 
