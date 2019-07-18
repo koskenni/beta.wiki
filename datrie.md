@@ -23,3 +23,12 @@ If you are using a server for which you have **only normal** user privileges, yo
     $ python3 -m pip install --install-option="--prefix=$HOME/.local" datrie
 
 You can use such a local installation just as easily as a global installation.  The only difference is that other users on the same computer must install their own copies.
+
+**Note:** Version 0.7.1 of datrie has been tested to work with beta.py.  If you want to install that specific version, you may do it by:
+
+    $ pip3 install datrie==0.7.1
+
+If you have installed a later version and meet problems such as obscure messages relating to memory allocation, you may replace the later version by the above version by:
+
+    $ pip install --force-reinstall datrie==0.7.1
+
