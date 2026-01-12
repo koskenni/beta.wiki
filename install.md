@@ -1,4 +1,4 @@
-# Installing *beta.py* on your computer
+# Installing *beta* on your computer
 
 Installing consists of:
 
