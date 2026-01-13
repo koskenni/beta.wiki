@@ -1,4 +1,4 @@
-# Python
+# Python 3 compiler and interpreter
 
 The betastr.py is written in Python 3, and the system on which you plan to use beta.py has to have Python 3 installed on it. If you are installing Python yourself, it is recommended that you install a recent or maybe even the latest stabile release of Python 3.  Loading external packages is easier if you use a Python version 3.4 or later.
 
