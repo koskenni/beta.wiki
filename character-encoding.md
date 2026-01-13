@@ -1,10 +1,10 @@
-# Characters used by beta.py and their coding
+# Characters used by Python beta and their encoding
 
-The beta.py is implemented in **Python 3** which uses internally **[[Unicode|https://unicode.org]] coding** which includes, in principle, all characters used by any (established and still used) writing system, see also [[the article in Wikipedia|https://en.wikipedia.org/wiki/Unicode]].  Many modern systems and programming languages have gone over to Unicode which has a parallel standard, ISO/IEC 10646. At the same time the use of eight-bit codings, such as Latin-1/ISO 8859-1 is fading away.
+Python beta is implemented in **Python 3** which uses internally **[[Unicode|https://unicode.org]] encoding** which includes, in principle, all characters used by any (established and still used) writing system, see also [[the article in Wikipedia|https://en.wikipedia.org/wiki/Unicode]].  Many modern systems and programming languages have gone over to Unicode which has a parallel standard, ISO/IEC 10646. The use of eight-bit encodings, such as Latin-1/ISO 8859-1 is fading away.
 
 In files, the Unicode characters are usually encoded according to **UTF-8** scheme, where characters are stored in one or several bytes.  Typically, English letters and punctuation characters are stored in one byte, and any other national characters such as *é, ü, ö, þ* require two bytes (even if they had an one-byte code in Latin-1).
 
-Editors, such as Emacs, are often too clever with character codings.  They are prepared to read in, process and save files in many different codings.  See the discussion at the end of this page to understand and handle codings with Emacs.
+Editors, such as Emacs, are often too clever with character encodings.  They are prepared to read in, process and save files in many different encodings.  See the discussion at the end of this page to understand and handle encodings with Emacs.
 
 ## Your terminal has to be in UTF-8
 
